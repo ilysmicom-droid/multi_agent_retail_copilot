@@ -1,0 +1,110 @@
+{
+  "objective": [
+    "利润最大化",
+    "库存周转率提升",
+    "高毛利商品曝光提升",
+    "用户转化率提升"
+  ],
+  "constraints": {
+    "max_discount": 0.18,
+    "avoid_low_margin_deep_discount": true,
+    "fresh_goods_priority_turnover": true
+  },
+  "strategies": [
+    {
+      "sku": "A001",
+      "name": "高端白酒500ml",
+      "category": "烟酒饮品",
+      "recommended_action": "常规曝光 + 关联推荐",
+      "discount_rate": 0.08,
+      "exposure_level": "中",
+      "reasoning": [
+        "平均日销量 12.33，利润率 33.1%",
+        "库存状态：补货风险，预计周转 2.11 天",
+        "机会分 0.57，适合执行 常规曝光 + 关联推荐"
+      ],
+      "scene": "周末宴请",
+      "reflection": "策略符合约束，无需回调。"
+    },
+    {
+      "sku": "A002",
+      "name": "精品红酒750ml",
+      "category": "烟酒饮品",
+      "recommended_action": "常规曝光 + 关联推荐",
+      "discount_rate": 0.08,
+      "exposure_level": "高",
+      "reasoning": [
+        "平均日销量 8.33，利润率 41.9%",
+        "库存状态：补货风险，预计周转 2.16 天",
+        "机会分 0.63，适合执行 常规曝光 + 关联推荐"
+      ],
+      "scene": "周末宴请",
+      "reflection": "策略符合约束，无需回调。"
+    },
+    {
+      "sku": "B001",
+      "name": "进口巧克力礼盒",
+      "category": "休闲食品",
+      "recommended_action": "高毛利重点曝光 + 礼盒化推荐",
+      "discount_rate": 0.05,
+      "exposure_level": "高",
+      "reasoning": [
+        "平均日销量 18.0，利润率 43.0%",
+        "库存状态：补货风险，预计周转 1.33 天",
+        "机会分 0.71，适合执行 高毛利重点曝光 + 礼盒化推荐"
+      ],
+      "scene": "晚间家庭消费",
+      "reflection": "策略符合约束，无需回调。"
+    },
+    {
+      "sku": "B002",
+      "name": "家庭装薯片",
+      "category": "休闲食品",
+      "recommended_action": "常规曝光 + 关联推荐",
+      "discount_rate": 0.08,
+      "exposure_level": "高",
+      "reasoning": [
+        "平均日销量 39.67，利润率 34.6%",
+        "库存状态：补货风险，预计周转 2.42 天",
+        "机会分 0.79，适合执行 常规曝光 + 关联推荐"
+      ],
+      "scene": "晚间家庭消费",
+      "reflection": "策略符合约束，无需回调。"
+    },
+    {
+      "sku": "C001",
+      "name": "有机牛奶1L",
+      "category": "乳品",
+      "recommended_action": "常规曝光 + 关联推荐",
+      "discount_rate": 0.08,
+      "exposure_level": "高",
+      "reasoning": [
+        "平均日销量 48.33，利润率 25.0%",
+        "库存状态：补货风险，预计周转 1.34 天",
+        "机会分 0.76，适合执行 常规曝光 + 关联推荐"
+      ],
+      "scene": "早餐",
+      "reflection": "策略符合约束，无需回调。"
+    },
+    {
+      "sku": "C002",
+      "name": "酸奶组合装",
+      "category": "乳品",
+      "recommended_action": "常规曝光 + 关联推荐",
+      "discount_rate": 0.08,
+      "exposure_level": "高",
+      "reasoning": [
+        "平均日销量 56.67，利润率 37.5%",
+        "库存状态：补货风险，预计周转 0.74 天",
+        "机会分 0.95，适合执行 常规曝光 + 关联推荐"
+      ],
+      "scene": "早餐",
+      "reflection": "策略符合约束，无需回调。"
+    }
+  ],
+  "summary": {
+    "high_exposure_items": 5,
+    "replenishment_items": 0,
+    "promotion_items": 6
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "loop_status": "feedback_collected",
+  "recommendation": "下一轮内容生成优先强化赢家版本的表达方式。",
+  "items": [
+    {
+      "sku": "A001",
+      "name": "高端白酒500ml",
+      "variant_a_ctr": 0.045,
+      "variant_b_ctr": 0.052,
+      "winner": "variant_b",
+      "learning": "品质与正品信任表达更适合本地零售转化"
+    },
+    {
+      "sku": "A002",
+      "name": "精品红酒750ml",
+      "variant_a_ctr": 0.048,
+      "variant_b_ctr": 0.054,
+      "winner": "variant_b",
+      "learning": "品质与正品信任表达更适合本地零售转化"
+    },
+    {
+      "sku": "B001",
+      "name": "进口巧克力礼盒",
+      "variant_a_ctr": 0.051,
+      "variant_b_ctr": 0.056,
+      "winner": "variant_b",
+      "learning": "品质与正品信任表达更适合本地零售转化"
+    },
+    {
+      "sku": "B002",
+      "name": "家庭装薯片",
+      "variant_a_ctr": 0.054,
+      "variant_b_ctr": 0.058,
+      "winner": "variant_b",
+      "learning": "品质与正品信任表达更适合本地零售转化"
+    },
+    {
+      "sku": "C001",
+      "name": "有机牛奶1L",
+      "variant_a_ctr": 0.057,
+      "variant_b_ctr": 0.06,
+      "winner": "variant_b",
+      "learning": "品质与正品信任表达更适合本地零售转化"
+    },
+    {
+      "sku": "C002",
+      "name": "酸奶组合装",
+      "variant_a_ctr": 0.06,
+      "variant_b_ctr": 0.062,
+      "winner": "variant_b",
+      "learning": "品质与正品信任表达更适合本地零售转化"
+    }
+  ]
+}

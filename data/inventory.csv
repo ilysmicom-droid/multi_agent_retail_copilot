@@ -1,0 +1,7 @@
+sku,current_stock,safety_stock,shelf_life_days,supplier_lead_time_days
+A001,26,10,730,3
+A002,18,8,730,4
+B001,24,12,180,2
+B002,96,30,270,2
+C001,65,40,14,1
+C002,42,35,18,1

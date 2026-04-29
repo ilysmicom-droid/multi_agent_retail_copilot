@@ -1,0 +1,89 @@
+{
+  "workflow_status": "completed",
+  "strategy_summary": {
+    "high_exposure_items": 5,
+    "replenishment_items": 0,
+    "promotion_items": 6
+  },
+  "tasks": [
+    {
+      "task_id": "TASK-A001",
+      "sku": "A001",
+      "status": "ready_to_publish",
+      "channels": [
+        "朋友圈",
+        "门店海报",
+        "社群",
+        "收银台推荐"
+      ],
+      "material_file": "poster_prompt_A001.txt",
+      "created_at": "2026-04-29T10:47:23"
+    },
+    {
+      "task_id": "TASK-A002",
+      "sku": "A002",
+      "status": "ready_to_publish",
+      "channels": [
+        "朋友圈",
+        "门店海报",
+        "社群",
+        "收银台推荐"
+      ],
+      "material_file": "poster_prompt_A002.txt",
+      "created_at": "2026-04-29T10:47:23"
+    },
+    {
+      "task_id": "TASK-B001",
+      "sku": "B001",
+      "status": "ready_to_publish",
+      "channels": [
+        "朋友圈",
+        "门店海报",
+        "社群",
+        "收银台推荐"
+      ],
+      "material_file": "poster_prompt_B001.txt",
+      "created_at": "2026-04-29T10:47:23"
+    },
+    {
+      "task_id": "TASK-B002",
+      "sku": "B002",
+      "status": "ready_to_publish",
+      "channels": [
+        "朋友圈",
+        "门店海报",
+        "社群",
+        "收银台推荐"
+      ],
+      "material_file": "poster_prompt_B002.txt",
+      "created_at": "2026-04-29T10:47:23"
+    },
+    {
+      "task_id": "TASK-C001",
+      "sku": "C001",
+      "status": "ready_to_publish",
+      "channels": [
+        "朋友圈",
+        "门店海报",
+        "社群",
+        "收银台推荐"
+      ],
+      "material_file": "poster_prompt_C001.txt",
+      "created_at": "2026-04-29T10:47:23"
+    },
+    {
+      "task_id": "TASK-C002",
+      "sku": "C002",
+      "status": "ready_to_publish",
+      "channels": [
+        "朋友圈",
+        "门店海报",
+        "社群",
+        "收银台推荐"
+      ],
+      "material_file": "poster_prompt_C002.txt",
+      "created_at": "2026-04-29T10:47:23"
+    }
+  ],
+  "next_step": "等待 A/B 测试数据回流，更新商品机会分与内容策略。"
+}
